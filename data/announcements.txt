@@ -1,6 +1,0 @@
-# club id|date|title|text
-9|2026-11-30|Spring club funding requests are open|Club treasurers can submit spring budget requests until December 18. Forms are in room S-230.
-6|2026-12-01|Scholarship workshop recording posted|If you missed the scholarship workshop, the slides are on our Instagram. Next meeting is the transfer panel on Dec 16.
-2|2026-12-03|New Raspberry Pi kits arrived|We have 10 new kits. Come to Thursday's build night if you want to start a project over winter break.
-1|2026-12-05|Room change for Wednesday|This week's C++ workshop is in F-904, not F-902. Bring a laptop if you have one.
-11|2026-12-07|Game jam is full|All 40 spots for the game jam are taken. Join the waitlist on our Discord.

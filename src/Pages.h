@@ -3,6 +3,7 @@
 
 #include "Data.h"
 
+#include <QColor>
 #include <QWidget>
 #include <vector>
 
@@ -14,6 +15,18 @@ class QListWidget;
 class QPlainTextEdit;
 class QPushButton;
 class QTableWidget;
+class QVBoxLayout;
+
+// BMCC colors used from C++ code. main.cpp's stylesheet uses the same values.
+const QColor NAVY("#1f3a68");
+const QColor ORANGE("#e8762d");
+const QColor MUTED("#6e6b64");
+
+// Title, subtitle and a divider line at the top of every page.
+void addPageTitle(QVBoxLayout* layout, const QString& title, const QString& subtitle);
+
+// "2026-12-09" -> "Wed, Dec 9"
+QString niceDate(const QString& isoDate);
 
 // Each page has refresh(), which MainWindow calls when the page is opened,
 // so changes made on another page (like joining a club) show up.
@@ -22,6 +35,7 @@ class ClubsPage : public QWidget {
 public:
     ClubsPage(DataStore& data, QWidget* parent = nullptr);
     void refresh();
+    void selectClub(int clubId);   // used by the Search page
 
 private:
     void showSelectedClub();
@@ -36,6 +50,7 @@ private:
     QCheckBox* m_onlyMine;
     QListWidget* m_list;
 
+    QLabel* m_categoryTag;
     QLabel* m_name;
     QLabel* m_details;
     QLabel* m_description;
@@ -75,6 +90,7 @@ private:
     QComboBox* m_club;
     QLineEdit* m_title;
     QPlainTextEdit* m_body;
+    QPushButton* m_postButton;
 };
 
 #endif

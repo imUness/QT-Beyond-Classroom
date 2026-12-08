@@ -1,0 +1,15 @@
+[
+    {
+        "username": "student",
+        "name": "Demo Student",
+        "major": "Computer Science",
+        "passwordHash": "7a4309d68f1128bb06993727f3e67ad4dec0d27ec0fbacc92edc4cdc49cc4455",
+        "joinedClubs": [
+            1,
+            6
+        ],
+        "events": [
+            1
+        ]
+    }
+]

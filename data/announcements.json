@@ -1,0 +1,37 @@
+[
+    {
+        "clubId": 9,
+        "date": "2026-11-30",
+        "title": "Spring club funding requests are open",
+        "body": "Club treasurers can submit spring budget requests until December 18. Forms are in room S-230.",
+        "author": "SGA Treasurer"
+    },
+    {
+        "clubId": 6,
+        "date": "2026-12-01",
+        "title": "Scholarship workshop recording posted",
+        "body": "If you missed the scholarship workshop, the slides are on our Instagram. Next meeting is the transfer panel on Dec 16.",
+        "author": "PTK Officers"
+    },
+    {
+        "clubId": 2,
+        "date": "2026-12-03",
+        "title": "New Raspberry Pi kits arrived",
+        "body": "We have 10 new kits. Come to Thursday's build night if you want to start a project over winter break.",
+        "author": "Robotics Club"
+    },
+    {
+        "clubId": 1,
+        "date": "2026-12-05",
+        "title": "Room change for Wednesday",
+        "body": "This week's C++ workshop is in F-904, not F-902. Bring a laptop if you have one.",
+        "author": "CS Club Officers"
+    },
+    {
+        "clubId": 11,
+        "date": "2026-12-07",
+        "title": "Game jam is full",
+        "body": "All 40 spots for the game jam are taken. Join the waitlist on our Discord.",
+        "author": "Esports Club"
+    }
+]

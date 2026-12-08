@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "clubId": 1,
+        "title": "Intro to C++ Workshop",
+        "date": "2026-12-09",
+        "time": "2:00 PM - 3:45 PM",
+        "location": "Fiterman Hall F-904",
+        "going": 41,
+        "capacity": 60
+    },
+    {
+        "id": 2,
+        "clubId": 10,
+        "title": "International Night",
+        "date": "2026-12-09",
+        "time": "2:00 PM - 4:00 PM",
+        "location": "199 Chambers St, Main Atrium",
+        "going": 112,
+        "capacity": 200
+    },
+    {
+        "id": 3,
+        "clubId": 2,
+        "title": "Robot Build Night",
+        "date": "2026-12-10",
+        "time": "4:30 PM - 6:30 PM",
+        "location": "199 Chambers St N-752",
+        "going": 22,
+        "capacity": 30
+    },
+    {
+        "id": 4,
+        "clubId": 8,
+        "title": "Student Film Screening",
+        "date": "2026-12-11",
+        "time": "1:30 PM - 3:30 PM",
+        "location": "70 Murray St M-302",
+        "going": 29,
+        "capacity": 50
+    },
+    {
+        "id": 5,
+        "clubId": 6,
+        "title": "Transfer Panel: CUNY and SUNY Schools",
+        "date": "2026-12-16",
+        "time": "2:00 PM - 3:30 PM",
+        "location": "199 Chambers St S-735",
+        "going": 88,
+        "capacity": 120
+    },
+    {
+        "id": 6,
+        "clubId": 4,
+        "title": "Mock Interview Practice",
+        "date": "2026-12-16",
+        "time": "2:15 PM - 4:00 PM",
+        "location": "199 Chambers St S-610",
+        "going": 34,
+        "capacity": 45
+    },
+    {
+        "id": 7,
+        "clubId": 11,
+        "title": "End of Semester Game Jam",
+        "date": "2026-12-19",
+        "time": "12:00 PM - 6:00 PM",
+        "location": "199 Chambers St S-215",
+        "going": 40,
+        "capacity": 40
+    }
+]

@@ -1,52 +1,60 @@
 # Beyond the Classroom
 
 A desktop app for BMCC students to find clubs, RSVP to events, and read club
-announcements. Written in C++ with Qt 6 for the interface.
+announcements. Written in C++ with Qt 6.
 
 ## Features
 
-- **Clubs**: search by name or topic, filter by category, see details, join or leave.
-- **Events**: list of upcoming events, RSVP or cancel, full events are blocked.
+- **Accounts**: sign up and log in. Passwords are stored as SHA-256 hashes, never as plain text.
+  Each student has their own joined clubs and RSVPs.
+- **Clubs**: filter by name or category, see details, join or leave.
+- **Events**: upcoming events, RSVP or cancel. Full events can't be joined.
 - **Announcements**: news from clubs, newest first. You can post for clubs you joined.
+- **Search**: one search box for clubs, events and announcements. Double-click a result to open its club.
+- **Account page**: edit your name and major, change your password, see your clubs and events, log out.
+
+Demo account: username `student`, password `bmcc2026`
 
 ## Project structure
 
 ```
 CMakeLists.txt
 src/
-    main.cpp          starts the app and sets the colors
-    Data.h / .cpp     Club, Event, Announcement and the DataStore class (plain C++, no Qt)
-    MainWindow.h/.cpp window with the sidebar
-    Pages.h / .cpp    the Clubs, Events and Announcements pages
+    main.cpp            starts the app, colors (stylesheet), login -> main window loop
+    Data.h / .cpp       Club, Event, Announcement, User and the DataStore class (JSON load/save)
+    MainWindow.h/.cpp   window with the sidebar
+    Pages.h / .cpp      Clubs, Events and Announcements pages
+    SearchPage.h/.cpp   Search page
+    Account.h / .cpp    login window and Account page
 data/
-    clubs.txt
-    events.txt
-    announcements.txt
+    clubs.json
+    events.json
+    announcements.json
+    users.json
 ```
 
-All data is stored in the text files in `data/`. Each line is one record and the
-fields are separated by `|`. When you join a club, RSVP, or post, the program
-rewrites the file, so your changes are still there next time you open it.
+All data is saved in the JSON files in `data/`, using Qt's built-in JSON classes
+(`QJsonDocument`, `QJsonArray`, `QJsonObject`). Every change (joining a club, RSVP,
+posting, editing your profile) is written to disk right away.
 
 ## Building
 
 You need CMake, a C++17 compiler and Qt 6.
 
-- Windows: install Qt from qt.io (choose the MSVC 64-bit version) and Visual Studio Build Tools.
-- macOS: `brew install qt cmake`
-- Linux: `sudo apt install qt6-base-dev cmake g++`
-
 macOS / Linux:
 ```bash
-cmake -B build
+cmake -B build -DCMAKE_PREFIX_PATH=<path to Qt, e.g. ~/Qt/6.5.3/macos>
 cmake --build build
 ./build/BeyondTheClassroom
 ```
 
-Windows (PowerShell, change the Qt path to your version):
+Windows (PowerShell):
 ```powershell
-cmake -B build -DCMAKE_PREFIX_PATH="C:\Qt\6.8.0\msvc2022_64"
+cmake -B build -DCMAKE_PREFIX_PATH="C:\Qt\6.8.3\msvc2022_64"
 cmake --build build --config Release
-C:\Qt\6.8.0\msvc2022_64\bin\windeployqt.exe build\Release\BeyondTheClassroom.exe
+C:\Qt\6.8.3\msvc2022_64\bin\windeployqt.exe build\Release\BeyondTheClassroom.exe
 .\build\Release\BeyondTheClassroom.exe
 ```
+
+The app reads and writes the `data/` folder of this project. To reset the data after
+testing, run `git checkout data/`.

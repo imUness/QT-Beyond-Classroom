@@ -1,0 +1,112 @@
+[
+    {
+        "id": 1,
+        "name": "Computer Science Club",
+        "category": "STEM",
+        "members": 142,
+        "meetingTime": "Wed 2:00 PM - 4:00 PM",
+        "room": "Fiterman Hall F-904",
+        "contact": "csclub@bmcc.cuny.edu",
+        "description": "Weekly coding sessions in C++ and Python, help with programming classes, and teams for hackathons."
+    },
+    {
+        "id": 2,
+        "name": "Robotics Club",
+        "category": "STEM",
+        "members": 64,
+        "meetingTime": "Thu 4:30 PM - 6:30 PM",
+        "room": "199 Chambers St N-752",
+        "contact": "robotics@bmcc.cuny.edu",
+        "description": "Build small robots with Arduino and Raspberry Pi. No experience needed, we teach the basics."
+    },
+    {
+        "id": 3,
+        "name": "Cybersecurity Club",
+        "category": "STEM",
+        "members": 89,
+        "meetingTime": "Wed 2:00 PM - 4:00 PM",
+        "room": "Fiterman Hall F-812",
+        "contact": "cyber@bmcc.cuny.edu",
+        "description": "Capture the flag practice, Linux basics, and study groups for the Security+ exam."
+    },
+    {
+        "id": 4,
+        "name": "Finance and Investing Club",
+        "category": "Business",
+        "members": 78,
+        "meetingTime": "Wed 2:00 PM - 4:00 PM",
+        "room": "199 Chambers St S-610",
+        "contact": "finance@bmcc.cuny.edu",
+        "description": "Learn how markets work, run a practice stock portfolio, and prepare for finance internships."
+    },
+    {
+        "id": 5,
+        "name": "Entrepreneurs Club",
+        "category": "Business",
+        "members": 95,
+        "meetingTime": "Tue 5:00 PM - 6:30 PM",
+        "room": "Fiterman Hall F-508",
+        "contact": "founders@bmcc.cuny.edu",
+        "description": "Pitch nights, guest speakers who started businesses, and help turning an idea into a plan."
+    },
+    {
+        "id": 6,
+        "name": "Phi Theta Kappa Honor Society",
+        "category": "Academic",
+        "members": 215,
+        "meetingTime": "Wed 2:00 PM - 3:30 PM",
+        "room": "199 Chambers St S-735",
+        "contact": "ptk@bmcc.cuny.edu",
+        "description": "Honor society for students with a 3.5 GPA. Transfer advice, scholarship workshops, and service projects."
+    },
+    {
+        "id": 7,
+        "name": "Pre-Med Society",
+        "category": "Health",
+        "members": 128,
+        "meetingTime": "Wed 2:00 PM - 4:00 PM",
+        "room": "199 Chambers St N-618",
+        "contact": "premed@bmcc.cuny.edu",
+        "description": "Talks with doctors and nurses, biology study groups, and information on health careers and transfer."
+    },
+    {
+        "id": 8,
+        "name": "Film and Media Club",
+        "category": "Arts",
+        "members": 110,
+        "meetingTime": "Fri 1:00 PM - 3:30 PM",
+        "room": "70 Murray St M-302",
+        "contact": "film@bmcc.cuny.edu",
+        "description": "Make short films together, learn editing and photography, and screen student work every semester."
+    },
+    {
+        "id": 9,
+        "name": "Student Government Association",
+        "category": "Leadership",
+        "members": 52,
+        "meetingTime": "Wed 2:00 PM - 4:00 PM",
+        "room": "199 Chambers St S-230",
+        "contact": "sga@bmcc.cuny.edu",
+        "description": "Represent students, decide club funding, and work with the college on student issues."
+    },
+    {
+        "id": 10,
+        "name": "International Students Club",
+        "category": "Culture",
+        "members": 136,
+        "meetingTime": "Thu 2:00 PM - 3:30 PM",
+        "room": "199 Chambers St S-312",
+        "contact": "global@bmcc.cuny.edu",
+        "description": "Language exchange, food nights, and cultural events for students from every country."
+    },
+    {
+        "id": 11,
+        "name": "Esports and Game Development Club",
+        "category": "Arts",
+        "members": 168,
+        "meetingTime": "Sat 3:00 PM - 6:00 PM",
+        "room": "199 Chambers St S-215",
+        "contact": "esports@bmcc.cuny.edu",
+        "description": "Play on CUNY esports teams or make your own games in Unity and C++."
+    }
+]

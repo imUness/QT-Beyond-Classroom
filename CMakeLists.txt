@@ -4,7 +4,7 @@ project(BeyondTheClassroom LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Lets Qt process classes that use Q_OBJECT (none right now, but needed if you add signals).
+# Lets Qt process classes that use Q_OBJECT (SearchPage and AccountPage have their own signals).
 set(CMAKE_AUTOMOC ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
@@ -17,6 +17,10 @@ add_executable(BeyondTheClassroom
     src/MainWindow.cpp
     src/Pages.h
     src/Pages.cpp
+    src/SearchPage.h
+    src/SearchPage.cpp
+    src/Account.h
+    src/Account.cpp
 )
 
 target_link_libraries(BeyondTheClassroom PRIVATE Qt6::Widgets)
