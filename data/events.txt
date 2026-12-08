@@ -1,0 +1,8 @@
+# id|club id|title|date|time|location|going|capacity|attending
+1|1|Intro to C++ Workshop|2026-12-09|2:00 PM - 3:45 PM|Fiterman Hall F-904|41|60|0
+2|10|International Night|2026-12-09|2:00 PM - 4:00 PM|199 Chambers St, Main Atrium|112|200|0
+3|2|Robot Build Night|2026-12-10|4:30 PM - 6:30 PM|199 Chambers St N-752|22|30|0
+4|8|Student Film Screening|2026-12-11|1:30 PM - 3:30 PM|70 Murray St M-302|29|50|0
+5|6|Transfer Panel: CUNY and SUNY Schools|2026-12-16|2:00 PM - 3:30 PM|199 Chambers St S-735|88|120|0
+6|4|Mock Interview Practice|2026-12-16|2:15 PM - 4:00 PM|199 Chambers St S-610|34|45|0
+7|11|End of Semester Game Jam|2026-12-19|12:00 PM - 6:00 PM|199 Chambers St S-215|40|40|0

@@ -1,0 +1,12 @@
+# id|name|category|members|meeting time|room|contact|joined|description
+1|Computer Science Club|STEM|142|Wed 2:00 PM - 4:00 PM|Fiterman Hall F-904|csclub@bmcc.cuny.edu|0|Weekly coding sessions in C++ and Python, help with programming classes, and teams for hackathons.
+2|Robotics Club|STEM|64|Thu 4:30 PM - 6:30 PM|199 Chambers St N-752|robotics@bmcc.cuny.edu|0|Build small robots with Arduino and Raspberry Pi. No experience needed, we teach the basics.
+3|Cybersecurity Club|STEM|89|Wed 2:00 PM - 4:00 PM|Fiterman Hall F-812|cyber@bmcc.cuny.edu|0|Capture the flag practice, Linux basics, and study groups for the Security+ exam.
+4|Finance and Investing Club|Business|78|Wed 2:00 PM - 4:00 PM|199 Chambers St S-610|finance@bmcc.cuny.edu|0|Learn how markets work, run a practice stock portfolio, and prepare for finance internships.
+5|Entrepreneurs Club|Business|95|Tue 5:00 PM - 6:30 PM|Fiterman Hall F-508|founders@bmcc.cuny.edu|0|Pitch nights, guest speakers who started businesses, and help turning an idea into a plan.
+6|Phi Theta Kappa Honor Society|Academic|215|Wed 2:00 PM - 3:30 PM|199 Chambers St S-735|ptk@bmcc.cuny.edu|0|Honor society for students with a 3.5 GPA. Transfer advice, scholarship workshops, and service projects.
+7|Pre-Med Society|Health|128|Wed 2:00 PM - 4:00 PM|199 Chambers St N-618|premed@bmcc.cuny.edu|0|Talks with doctors and nurses, biology study groups, and information on health careers and transfer.
+8|Film and Media Club|Arts|110|Fri 1:00 PM - 3:30 PM|70 Murray St M-302|film@bmcc.cuny.edu|0|Make short films together, learn editing and photography, and screen student work every semester.
+9|Student Government Association|Leadership|52|Wed 2:00 PM - 4:00 PM|199 Chambers St S-230|sga@bmcc.cuny.edu|0|Represent students, decide club funding, and work with the college on student issues.
+10|International Students Club|Culture|136|Thu 2:00 PM - 3:30 PM|199 Chambers St S-312|global@bmcc.cuny.edu|0|Language exchange, food nights, and cultural events for students from every country.
+11|Esports and Game Development Club|Arts|168|Sat 3:00 PM - 6:00 PM|199 Chambers St S-215|esports@bmcc.cuny.edu|0|Play on CUNY esports teams or make your own games in Unity and C++.
